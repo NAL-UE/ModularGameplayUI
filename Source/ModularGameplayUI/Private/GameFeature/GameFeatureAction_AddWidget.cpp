@@ -7,7 +7,7 @@
 #include "GameFeaturesSubsystemSettings.h"
 #include "CommonUIExtensions.h"
 #include "UIExtensionSystem.h"
-#include "GameFeature/GameFeatureAction_WorldActionBase.h"
+#include "GameFeature/GameFeatureAction_ModularWorldBase.h"
 
 #if WITH_EDITOR
 #include "Misc/DataValidation.h"

@@ -5,7 +5,7 @@
 #include "CommonActivatableWidget.h"
 #include "GameplayTagContainer.h"
 #include "UIExtensionSystem.h"
-#include "GameFeature/GameFeatureAction_WorldActionBase.h"
+#include "GameFeature/GameFeatureAction_ModularWorldBase.h"
 
 #include "GameFeatureAction_AddWidget.generated.h"
 
@@ -45,7 +45,7 @@ struct FModularGameplayHUDElementEntry
  * GameFeatureAction responsible for granting abilities (and attributes) to actors of a specified type.
  */
 UCLASS(MinimalAPI, meta = (DisplayName = "Add Widgets"))
-class UGameFeatureAction_AddWidgets final : public UGameFeatureAction_WorldActionBase
+class UGameFeatureAction_AddWidgets final : public UGameFeatureAction_ModularWorldBase
 {
 	GENERATED_BODY()
 
@@ -88,9 +88,9 @@ private:
 
 	TMap<FGameFeatureStateChangeContext, FPerContextData> ContextData;
 
-	//~ Begin UGameFeatureAction_WorldActionBase interface
+	//~ Begin UGameFeatureAction_ModularWorldBase interface
 	virtual void AddToWorld(const FWorldContext& WorldContext, const FGameFeatureStateChangeContext& ChangeContext) override;
-	//~ End UGameFeatureAction_WorldActionBase interface
+	//~ End UGameFeatureAction_ModularWorldBase interface
 
 	void Reset(FPerContextData& ActiveData);
 

@@ -24,6 +24,7 @@ public class ModularGameplayUI : ModuleRules
 			new string[]
 			{
 				"CommonLoadingScreen",
+				"ControlFlows",
 				"Core",
 				"EnhancedInput",
 				"GameplayTags",
@@ -32,8 +33,8 @@ public class ModularGameplayUI : ModuleRules
 				"UIExtension"
 			}
 			);
-			
-		
+
+
 		PrivateDependencyModuleNames.AddRange(
 			new string[]
 			{
@@ -41,8 +42,8 @@ public class ModularGameplayUI : ModuleRules
 				"CommonInput",
 				"CommonUI",
 				"CommonUser",
-				"ControlFlows",
 				"CoreUObject",
+				"DeveloperSettings",
 				"Engine",
 				"GameFeatures",
 				"GameplayAbilities",

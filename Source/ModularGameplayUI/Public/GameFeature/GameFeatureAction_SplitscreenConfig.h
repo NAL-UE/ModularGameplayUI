@@ -2,7 +2,7 @@
 
 #pragma once
 
-#include "GameFeature/GameFeatureAction_WorldActionBase.h"
+#include "GameFeature/GameFeatureAction_ModularWorldBase.h"
 #include "UObject/ObjectKey.h"
 #include "GameFeatureAction_SplitscreenConfig.generated.h"
 
@@ -18,7 +18,7 @@ struct FWorldContext;
  * GameFeatureAction responsible for granting abilities (and attributes) to actors of a specified type.
  */
 UCLASS(MinimalAPI, meta = (DisplayName = "Splitscreen Config"))
-class UGameFeatureAction_SplitscreenConfig final : public UGameFeatureAction_WorldActionBase
+class UGameFeatureAction_SplitscreenConfig final : public UGameFeatureAction_ModularWorldBase
 {
 	GENERATED_BODY()
 
@@ -27,9 +27,9 @@ public:
 	virtual void OnGameFeatureDeactivating(FGameFeatureDeactivatingContext& Context) override;
 	//~ End UGameFeatureAction interface
 
-	//~ Begin UGameFeatureAction_WorldActionBase interface
+	//~ Begin UGameFeatureAction_ModularWorldBase interface
 	virtual void AddToWorld(const FWorldContext& WorldContext, const FGameFeatureStateChangeContext& ChangeContext) override;
-	//~ End UGameFeatureAction_WorldActionBase interface
+	//~ End UGameFeatureAction_ModularWorldBase interface
 
 public:
 	UPROPERTY(EditAnywhere, Category=Action)
