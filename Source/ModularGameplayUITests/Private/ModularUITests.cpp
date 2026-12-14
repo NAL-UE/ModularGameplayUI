@@ -27,7 +27,7 @@ bool FModularAddWidgetsActionCDOTest::RunTest(const FString& Parameters)
 	TestTrue(TEXT("AddWidgets must derive from UGameFeatureAction_ModularWorldBase"),
 		ActionClass->IsChildOf(UGameFeatureAction_ModularWorldBase::StaticClass()));
 	TestFalse(TEXT("AddWidgets must not be abstract"),
-		!ActionClass->HasAnyClassFlags(CLASS_Abstract));
+		ActionClass->HasAnyClassFlags(CLASS_Abstract));
 
 	return true;
 }
